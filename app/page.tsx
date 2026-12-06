@@ -94,6 +94,7 @@ export default function Home() {
         <section id="projects">
           <h2>Selected Projects</h2>
           <div className="project-list">
+            <article><div><span>Creative Generation · 2026</span><h3><a href="https://wta-xi.vercel.app" target="_blank" rel="noreferrer">Who’s That Animal? ↗</a></h3><p>Explored text-guided generation of object–animal image pairs sharing a common silhouette, comparing sequential mask transfer and parallel consensus generation using Stable Diffusion 2 and ControlNet.</p></div><ul><li>Generative AI</li><li>Diffusion Models</li><li>ControlNet</li></ul></article>
             <article><div><span>Tech for Impact · 2025</span><h3><a href="https://github.com/JoohoSon24/Tech_for_impact" target="_blank" rel="noreferrer">Ieum ↗</a></h3><p>Developed an AI assistant-powered communication service designed to help adolescents with developmental disabilities express themselves and engage in supportive conversations.</p></div><ul><li>Assistive AI</li><li>Conversational UX</li><li>Social Impact</li></ul></article>
             <article><div><span>Field Study · 2026</span><h3>Starlink × Sky View</h3><p>Measured the relationship between sky obstruction and satellite-internet performance by synchronizing terminal, GPS, network, and sky-mask data.</p></div><ul><li>Networking</li><li>Measurement</li><li>Data Analysis</li></ul></article>
             <article><div><span>Reinforcement Learning · 2026</span><h3>Top-Gun RL</h3><p>Developed a combat-simulation training workflow using PPO, SAC, curriculum learning, self-play, checkpoint recovery, and sequence replay.</p></div><ul><li>Self-play</li><li>PPO / SAC</li><li>Simulation</li></ul></article>
@@ -175,7 +176,7 @@ export default function Home() {
         </section>
 
         <footer>
-          <p>© 2026 Jooho Son · Last updated October 2026</p>
+          <p>© 2026 Jooho Son · Last updated December 2026</p>
           <button className={appreciated ? 'appreciated' : ''} onClick={toggleAppreciation} aria-pressed={appreciated}>
             {appreciated ? <Check /> : <Heart />} {appreciated ? 'Thank you!' : 'Appreciate this portfolio'}
           </button>
