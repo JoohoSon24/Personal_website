@@ -82,11 +82,11 @@ export default function Home() {
           <h2>CVLab Publications & Ongoing Research</h2>
           <article className="publication">
             <div className="pub-year">2026</div>
-            <div><h3>4D Novel View Synthesis</h3><p>KAIST CVLab collaborative research · <strong>Contributor (non-first author)</strong></p><p className="muted">Contributed literature review, experimental-condition design, quantitative evaluation tables, baseline comparisons, and paper figures for dynamic-scene reconstruction research.</p><span className="tag">Manuscript under review</span></div>
+            <div><h3><a href="https://cvlab-kaist.github.io/FL4N/" target="_blank" rel="noreferrer">4D Novel View Synthesis ↗</a></h3><p>KAIST CVLab collaborative research · <strong>Contributor (non-first author)</strong></p><p className="muted">Contributed literature review, experimental-condition design, quantitative evaluation tables, baseline comparisons, and paper figures for dynamic-scene reconstruction research.</p><span className="tag">Manuscript under review</span></div>
           </article>
           <article className="publication">
-            <div className="pub-year">Ongoing</div>
-            <div><h3>City-Scale Mesh Reconstruction</h3><p>KAIST CVLab collaborative research · <strong>Contributor</strong></p><p className="muted">Contributing prior-art and baseline analysis, problem formulation, pipeline design, and weekly research materials for large-scale urban 3D reconstruction.</p><span className="tag ongoing">Work in progress</span></div>
+            <div className="pub-year">2026</div>
+            <div><h3><a href="https://metro-mesh.github.io" target="_blank" rel="noreferrer">City-Scale Mesh Reconstruction ↗</a></h3><p>KAIST CVLab collaborative research · <strong>Contributor</strong></p><p className="muted">Contributing prior-art and baseline analysis, problem formulation, pipeline design, and weekly research materials for large-scale urban 3D reconstruction.</p><span className="tag">Manuscript under review</span></div>
           </article>
           <p className="section-note">Additional project pages, paper links, and code will be added as they become publicly available.</p>
         </section>
