@@ -158,6 +158,7 @@ export default function Home() {
             <article><time>Previous</time><details><summary><span><span className="timeline-label muted-label">Previous research lab</span><strong>KAIST DSAIL</strong></span><span className="expand-mark">+</span></summary><p>Undergraduate Researcher · Reviewed AI for Science research and studied graph learning and scientific reasoning pipelines.</p></details></article>
             <article><time>2026</time><details><summary><strong>Hanwha Life Future Talent Contest</strong><span className="expand-mark">+</span></summary><p>3rd Prize, AI Sector · Recognized for an AI project in Hanwha Life&apos;s future-talent competition before joining CVLab.</p></details></article>
             <article className="current-role"><time>2026 — Present</time><details><summary><span><span className="timeline-label">Current research lab</span><strong>KAIST Computer Vision Lab (CVLab)</strong></span><span className="expand-mark">+</span></summary><p>Undergraduate Researcher · Joined CVLab after the Hanwha Life contest, following the earlier research experience at DSAIL. Currently conducting research on 4D novel-view synthesis, city-scale mesh reconstruction, action latent representations, and vision-language-action models.</p></details></article>
+            <article><time>2026 — Sep 2028</time><details><summary><strong>Republic of Korea Air Force (ROKAF)</strong><span className="expand-mark">+</span></summary><p>Military Service · Information and Communications Specialist.</p></details></article>
           </div>
         </section>
 
